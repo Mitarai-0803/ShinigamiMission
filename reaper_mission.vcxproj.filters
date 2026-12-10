@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="program">
+      <UniqueIdentifier>{0c8d419b-7fbf-46a5-9d30-f09afe1cddfa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="program\cpp">
+      <UniqueIdentifier>{16c71851-9a1a-4c45-9b83-c73a5d7d9816}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="program\h">
+      <UniqueIdentifier>{4a07bcc8-9045-47a6-92d0-d89c993c3f73}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="program\Enemy.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Font.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Game.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Gate.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Hit.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Main.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Player.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Struct.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Title.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\UserInterface.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Player_Attack.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Background.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Debug.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Float2.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Result.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Item.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\MoveEffect.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Animation.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Enemy_Base.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Random.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Item_Base.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Player_Hp.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Image.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Str_Button.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Shot_Base.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Ranking_Data.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Ranking.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Boss_Base.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Image_Button.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Setting.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Music.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Window.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Name.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Load.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Click_Effect.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Boss.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Boss_Shot.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Tutorial.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Pause.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Volume_Bar.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Boss_Ui.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Credit.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\BossStory.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Story.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\One_Line_Char_Draw.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Function.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="program\Int2.cpp">
+      <Filter>program\cpp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="program\Main.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Player.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Struct.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Title.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\UserInterface.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Player_Attack.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Background.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Debug.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Enemy.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Font.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Function.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Game.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Gate.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Hit.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Float2.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Result.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Item.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\MoveEffect.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Animation.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Enemy_Base.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Random.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Item_Base.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Player_Hp.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Image.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Str_Button.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Shot_Base.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Ranking_Data.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Ranking.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Boss_Base.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Image_Button.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Setting.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Music.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Window.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Name.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Load.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Click_Effect.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Boss.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Boss_Shot.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Tutorial.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Pause.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Volume_Bar.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Boss_Ui.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Credit.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\BossStory.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Story.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\One_Line_Char_Draw.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Int2.h">
+      <Filter>program\h</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
